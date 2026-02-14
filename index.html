@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Valentine's Day</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            background: linear-gradient(135deg, #ff69b4 0%, #ff1493 100%);
+            font-family: 'Arial', sans-serif;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            overflow: hidden;
+        }
+        .container {
+            text-align: center;
+            background: rgba(255, 255, 255, 0.95);
+            padding: 60px 40px;
+            border-radius: 20px;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+            max-width: 700px;
+        }
+        h1 {
+            font-size: 48px;
+            color: #ff1493;
+            margin-bottom: 30px;
+            animation: pulse 2s infinite;
+        }
+        .message {
+            font-size: 20px;
+            color: #333;
+            line-height: 1.8;
+            font-weight: 500;
+            margin: 30px 0;
+        }
+        .heart {
+            display: inline-block;
+            animation: heartbeat 1.5s infinite;
+        }
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+        }
+        @keyframes heartbeat {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.2); }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>💕 Happy Valentine's Day 💕</h1>
+        <p class="message">
+            ទោះបីអ្នកនៅឆ្ងាយ ក៏អ្នកនៅជិតក្នុងបេះដូងខ្ញុំជានិច្ច។<br><br>
+            ខ្ញុំនឹកអ្នកខ្លាំងណាស់ ពាក្យមិនអាចពិពណ៌នាបានទេ ប៉ុន្តែការស្រឡាញ់អ្នកធ្វើឲ្យចម្ងាយមើលទៅងាយស្រួល។<br><br>
+            រាល់ថ្ងៃ ខ្ញុំអរគុណដែលមានអ្នកក្នុងជីវិតខ្ញុំ។<br><br>
+            សូមរង់ចាំខ្ញុំនៅទីនេះ ខ្ញុំស្រឡាញ់អ្នកកាន់តែច្រើនរាល់ថ្ងៃ។
+            <span class="heart">💗</span>
+        </p>
+    </div>
+</body>
+</html>
